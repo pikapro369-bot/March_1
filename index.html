@@ -55,13 +55,14 @@ section.show { opacity: 1; transform: translateY(0); }
   
 
   <div id="lock-screen">
-    <img src="Bear-lock.gif" alt="Sleeping Bears" />
-    <h2>Only My Favorite Person 🔒❤️</h2>
-    <p>Type our special date (Hint: <b>0103</b>)</p>
-    <input type="text" id="pass-input" placeholder="0103" />
-    <button type="button" class="btn" onclick="var v=document.getElementById('pass-input').value.trim(); if(v=='0103'||v=='103'){document.getElementById('lock-screen').style.display='none';document.getElementById('main-content').style.display='block';document.getElementById('music-btn').style.display='block';document.getElementById('bg-music').play();setInterval(function(){var d=Math.abs(Date.now()-1772303400000);document.getElementById('days').innerText=Math.floor(d/86400000);document.getElementById('hours').innerText=Math.floor((d%86400000)/3600000);document.getElementById('minutes').innerText=Math.floor((d%3600000)/60000);document.getElementById('seconds').innerText=Math.floor((d%60000)/1000);},1000);}else{document.getElementById('error-msg').style.display='block';}">Unlock My Heart 🗝️</button>
-    <p id="error-msg">Wrong date! Try 0103 my love 😘</p>
+  <img src="Bear-lock.gif" alt="Sleeping Bears" style="animation:pulseLock 3s ease-in-out infinite;" />
+  <h2 style="letter-spacing:1px;">A Private World For Two 🔒🌹</h2>
+  <p style="font-size:0.92rem;color:#E2CFD6;max-width:280px;">Only the girl who owns my heart holds the 4-digit key to enter... 🗝️✨</p>
+  <input type="password" id="pass-input" maxlength="4" placeholder="• • • •" style="letter-spacing:6px;font-weight:bold;" />
+  <button type="button" class="btn" onclick="var v=document.getElementById('pass-input').value.trim();if(v=='0103'||v=='103'){document.getElementById('lock-screen').style.display='none';document.getElementById('main-content').style.display='block';document.getElementById('music-btn').style.display='block';document.getElementById('bg-music').play();setInterval(function(){var d=Math.abs(Date.now()-1772303400000);document.getElementById('days').innerText=Math.floor(d/86400000);document.getElementById('hours').innerText=Math.floor((d%86400000)/3600000);document.getElementById('minutes').innerText=Math.floor((d%3600000)/60000);document.getElementById('seconds').innerText=Math.floor((d%60000)/1000);},1000);}else{var e=document.getElementById('error-msg');e.style.display='block';e.style.animation='none';e.offsetHeight;e.style.animation='textFade 0.4s ease';}">Unlock My Heart 🗝️</button>
+  <p id="error-msg">Wrong key, my love... think of our special day 😘❤️</p>
   </div>
+    
 
   <div id="main-content">
     <section>
