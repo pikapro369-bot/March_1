@@ -43,8 +43,10 @@ section.show { opacity: 1; transform: translateY(0); }
   </style>
 </head>
 <body>
-  <audio id="bg-music" src="song.mp3" loop></audio>
-  <button type="button" id="music-btn" onclick="var a=document.getElementById('bg-music');if(a.paused){a.play();this.innerText='🎵 Pause';}else{a.pause();this.innerText='🔇 Play';}">🎵 Pause</button>
+  <audio id="bg-music" src="song.mp3" loop ontimeupdate="if(this.duration)document.getElementById('prog-line').style.width=(this.currentTime/this.duration*100)+'%';"></audio>
+<button type="button" id="music-btn" style="position:fixed;top:14px;right:14px;z-index:5000;background:#1C0C13;color:#FFF;border:1px solid #F4C2C2;padding:8px 14px 11px;border-radius:16px;font-weight:bold;display:none;overflow:hidden;min-width:105px;box-shadow:0 4px 15px rgba(225,29,72,0.5);" onclick="var a=document.getElementById('bg-music');if(a.paused){a.play();document.getElementById('m-txt').innerText='🎵 Pause';}else{a.pause();document.getElementById('m-txt').innerText='🔇 Play';}"><span id="m-txt">🎵 Pause</span><div style="position:absolute;bottom:0;left:0;width:100%;height:3px;background:rgba(255,255,255,0.15);"><div id="prog-line" style="height:100%;width:0%;background:#FDA4AF;box-shadow:0 0 8px #E11D48,0 0 12px #FFF;transition:width 0.25s linear;"></div></div></button>
+  
+  
 
   <div id="lock-screen">
     <img src="Bear-lock.gif" alt="Sleeping Bears" />
