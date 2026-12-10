@@ -32,7 +32,9 @@ section.show { opacity: 1; transform: translateY(0); }
     .time-box span { display: block; font-size: 1.3rem; font-weight: bold; color: #FDA4AF; }
     .timeline-item { background: #14080D; border-left: 3px solid #E11D48; padding: 10px 14px; margin-bottom: 10px; text-align: left; }
     .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .flip-card { background: #261019; border: 1px solid #F4C2C2; border-radius: 15px; padding: 14px 8px; min-height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .@keyframes cardFlip { 0% { transform: perspective(600px) rotateY(90deg) scale(0.95); opacity: 0.2; } 100% { transform: perspective(600px) rotateY(0deg) scale(1); opacity: 1; } }
+.flip-card { background: #261019; border: 1px solid #F4C2C2; border-radius: 15px; padding: 14px 8px; min-height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: pointer; }
+    
     .flip-card img { width: 65px; border-radius: 10px; margin-bottom: 6px; }
     .card-back { display: none; font-size: 0.9rem; color: #FFF; }
     .coupon { background: #261019; border: 1px dashed #F4C2C2; border-radius: 14px; padding: 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; text-align: left; }
