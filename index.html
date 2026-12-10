@@ -88,16 +88,13 @@ section.show { opacity: 1; transform: translateY(0); }
 
     <section>
       <h2>Tap Each Card to Read 🃏✨</h2>
-      <div class="card-grid">
-        <div class="flip-card" onclick="this.style.animation='none';this.offsetHeight;this.style.animation='cardFlip 0.45s ease-out';var f=this.children[0],b=this.children[1];f.style.display=b.style.display=='block'?'block':'none';b.style.display=b.style.display=='block'?'none':'block';">
-          :'none';b.style.display=b.style.display=='block'?'none':'block';"><div class="card-front"><img src="Bear-work.gif" /><b>Your Strength 💪</b></div><div class="card-back">You work so hard every single day without complaining. I am so proud of you! 👑❤️</div></div>
-        <div class="flip-card" onclick="this.style.animation='none';this.offsetHeight;this.style.animation='cardFlip 0.45s ease-out';var f=this.children[0],b=this.children[1];f.style.display=b.style.display=='block'?'block':'none';b.style.display=b.style.display=='block'?'none':'block';">
-          :'none';b.style.display=b.style.display=='block'?'none':'block';"><div class="card-front"><img src="Bear-short.gif" /><b>Your Height 🤏</b></div><div class="card-back">You are tiny, yet you take up 100% of the space inside my heart! 🫀😂</div></div>
-        <div class="flip-card" onclick="this.style.animation='none';this.offsetHeight;this.style.animation='cardFlip 0.45s ease-out';var f=this.children[0],b=this.children[1];f.style.display=b.style.display=='block'?'block':'none';b.style.display=b.style.display=='block'?'none':'block';">
-          :'none';b.style.display=b.style.display=='block'?'none':'block';"><div class="card-front"><span style="font-size:2.2rem;">🍯</span><b>Your Sweetness 🥰</b></div><div class="card-back">One gentle word from you takes away all my stress instantly. 🕊️💖</div></div>
-        <div class="flip-card" onclick="this.style.animation='none';this.offsetHeight;this.style.animation='cardFlip 0.45s ease-out';var f=this.children[0],b=this.children[1];f.style.display=b.style.display=='block'?'block':'none';b.style.display=b.style.display=='block'?'none':'block';">
-          :'none';b.style.display=b.style.display=='block'?'none':'block';"><div class="card-front"><span style="font-size:2.2rem;">🛌</span><b>Your Naps 😴</b></div><div class="card-back">You act like a giant boss all day, then turn into a sleepy baby at night! 👶💤</div></div>
-      </div>
+            <div class="card-grid">
+        <div class="flip-card" onclick="flip(this)"><div class="card-front"><img src="Bear-work.gif" /><b>Your Strength 💪</b></div><div class="card-back">You work so hard every single day without complaining. I am so proud of you! 👑❤️</div></div>
+        <div class="flip-card" onclick="flip(this)"><div class="card-front"><img src="Bear-short.gif" /><b>Your Height 🤏</b></div><div class="card-back">You are tiny, yet you take up 100% of the space inside my heart! 🫀😂</div></div>
+        <div class="flip-card" onclick="flip(this)"><div class="card-front"><span style="font-size:2.2rem;">🍯</span><b>Your Sweetness 🥰</b></div><div class="card-back">One gentle word from you takes away all my stress instantly. 🕊️💖</div></div>
+        <div class="flip-card" onclick="flip(this)"><div class="card-front"><span style="font-size:2.2rem;">🛌</span><b>Your Naps 😴</b></div><div class="card-back">You act like a giant boss all day, then turn into a sleepy baby at night! 👶💤</div></div>
+            </div>
+      
     </section>
 
     <section>
@@ -138,6 +135,7 @@ I LOVE YOU much deeper than words can ever show.. 😉💗🌹</p><br>
        
   </div>
   <script>var obs=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('show');});},{threshold:0.15});document.querySelectorAll('section').forEach(function(s){obs.observe(s);});</script>
+  <script>function flip(c){c.style.animation='none';c.offsetHeight;c.style.animation='cardFlip 0.45s ease-out';var f=c.children[0],b=c.children[1];var show=b.style.display!='block';f.style.display=show?'none':'block';b.style.display=show?'block':'none';}</script>
   
 </body>
 </html>
